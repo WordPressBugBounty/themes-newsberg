@@ -59,9 +59,10 @@
 
 .mg-headwidget .navbar-wp .navbar-nav > li> a:hover {
     color: rgba(255,255,255,0.71);
+	background: none;
 }
 
-.mg-headwidget .navbar-wp .navbar-nav > li > a:focus, .mg-headwidget .navbar-wp .navbar-nav > .active > a, .mg-headwidget .navbar-wp .navbar-nav > .active > a:hover, .mg-headwidget .navbar-wp .navbar-nav > .active > a:focus {
+header.mg-headwidget .navbar-wp .navbar-nav > li > a:focus, header.mg-headwidget .navbar-wp .navbar-nav > .active > a, header.mg-headwidget .navbar-wp .navbar-nav > .active > a:hover, header.mg-headwidget .navbar-wp .navbar-nav > .active > a:focus {
 	color: #fff;
 	background: #d10014;
 }
@@ -104,7 +105,7 @@ a.newsup-categories.category-color-4{background: #82b74b;}
 	background: #d10014;
 	color: #fff;
 }
-.navbar-wp .dropdown-menu > li > a:hover, .navbar-wp .dropdown-menu > li > a:focus {
+header.mg-headwidget .navbar-wp .dropdown-menu > li > a:hover, header.mg-headwidget .navbar-wp .dropdown-menu > li > a:focus {
 	background: #d10014;
 }
 .navbar-wp .navbar-nav > .disabled > a, .navbar-wp .navbar-nav > .disabled > a:hover, .navbar-wp .navbar-nav > .disabled > a:focus {
